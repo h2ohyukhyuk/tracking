@@ -26,7 +26,7 @@ events:
       .NET Framework용 Microsoft (R) Build Engine 버전 16.11.2+f32259642
       Copyright (C) Microsoft Corporation. All rights reserved.
       
-      빌드 시작: 2024-01-02 오전 3:08:40
+      빌드 시작: 2024-01-02 오후 11:43:21
       1 노드의 "C:\\projects\\tracking\\build\\CMakeFiles\\3.27.1\\CompilerIdC\\CompilerIdC.vcxproj" 프로젝트(기본 대상)입니다.
       PrepareForBuild:
         "Debug\\" 디렉터리를 만들고 있습니다.
@@ -61,7 +61,7 @@ events:
           경고 0개
           오류 0개
       
-      경과 시간: 00:00:02.71
+      경과 시간: 00:00:02.43
       
       
       Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.exe"
@@ -89,7 +89,7 @@ events:
       .NET Framework용 Microsoft (R) Build Engine 버전 16.11.2+f32259642
       Copyright (C) Microsoft Corporation. All rights reserved.
       
-      빌드 시작: 2024-01-02 오전 3:08:43
+      빌드 시작: 2024-01-02 오후 11:43:24
       1 노드의 "C:\\projects\\tracking\\build\\CMakeFiles\\3.27.1\\CompilerIdCXX\\CompilerIdCXX.vcxproj" 프로젝트(기본 대상)입니다.
       PrepareForBuild:
         "Debug\\" 디렉터리를 만들고 있습니다.
@@ -124,7 +124,7 @@ events:
           경고 0개
           오류 0개
       
-      경과 시간: 00:00:01.99
+      경과 시간: 00:00:02.05
       
       
       Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.exe"
@@ -143,8 +143,8 @@ events:
     checks:
       - "Detecting C compiler ABI info"
     directories:
-      source: "C:/projects/tracking/build/CMakeFiles/CMakeScratch/TryCompile-lm9q43"
-      binary: "C:/projects/tracking/build/CMakeFiles/CMakeScratch/TryCompile-lm9q43"
+      source: "C:/projects/tracking/build/CMakeFiles/CMakeScratch/TryCompile-m8bygo"
+      binary: "C:/projects/tracking/build/CMakeFiles/CMakeScratch/TryCompile-m8bygo"
     cmakeVariables:
       CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
       CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
@@ -153,48 +153,48 @@ events:
       variable: "CMAKE_C_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: 'C:/projects/tracking/build/CMakeFiles/CMakeScratch/TryCompile-lm9q43'
+        Change Dir: 'C:/projects/tracking/build/CMakeFiles/CMakeScratch/TryCompile-m8bygo'
         
-        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2019/Community/MSBuild/Current/Bin/MSBuild.exe" cmTC_6edf0.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=16.0 /v:n
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2019/Community/MSBuild/Current/Bin/MSBuild.exe" cmTC_a8bc1.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=16.0 /v:n
         .NET Framework용 Microsoft (R) Build Engine 버전 16.11.2+f32259642
         Copyright (C) Microsoft Corporation. All rights reserved.
         
-        빌드 시작: 2024-01-02 오전 3:08:45
-        1 노드의 "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lm9q43\\cmTC_6edf0.vcxproj" 프로젝트(기본 대상)입니다.
+        빌드 시작: 2024-01-02 오후 11:43:26
+        1 노드의 "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-m8bygo\\cmTC_a8bc1.vcxproj" 프로젝트(기본 대상)입니다.
         PrepareForBuild:
-          "cmTC_6edf0.dir\\Debug\\" 디렉터리를 만들고 있습니다.
-          "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lm9q43\\Debug\\" 디렉터리를 만들고 있습니다.
-          "cmTC_6edf0.dir\\Debug\\cmTC_6edf0.tlog\\" 디렉터리를 만들고 있습니다.
+          "cmTC_a8bc1.dir\\Debug\\" 디렉터리를 만들고 있습니다.
+          "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-m8bygo\\Debug\\" 디렉터리를 만들고 있습니다.
+          "cmTC_a8bc1.dir\\Debug\\cmTC_a8bc1.tlog\\" 디렉터리를 만들고 있습니다.
         InitializeBuildStatus:
-          "AlwaysCreate"이(가) 지정되었기 때문에 "cmTC_6edf0.dir\\Debug\\cmTC_6edf0.tlog\\unsuccessfulbuild"을(를) 만들고 있습니다.
+          "AlwaysCreate"이(가) 지정되었기 때문에 "cmTC_a8bc1.dir\\Debug\\cmTC_a8bc1.tlog\\unsuccessfulbuild"을(를) 만들고 있습니다.
         VcpkgTripletSelection:
           Using triplet "x64-windows" from "C:\\library\\vcpkg\\installed\\x64-windows\\"
           Using normalized configuration "Release"
         ClCompile:
-          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\Community\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\CL.exe /c /I"C:\\library\\vcpkg\\installed\\x64-windows\\include" /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_6edf0.dir\\Debug\\\\" /Fd"cmTC_6edf0.dir\\Debug\\vc142.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-3.27\\Modules\\CMakeCCompilerABI.c"
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\Community\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\CL.exe /c /I"C:\\library\\vcpkg\\installed\\x64-windows\\include" /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_a8bc1.dir\\Debug\\\\" /Fd"cmTC_a8bc1.dir\\Debug\\vc142.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-3.27\\Modules\\CMakeCCompilerABI.c"
           Microsoft (R) C/C++ 최적화 컴파일러 버전 19.29.30153(x64)
           Copyright (c) Microsoft Corporation. All rights reserved.
           CMakeCCompilerABI.c
-          cl /c /I"C:\\library\\vcpkg\\installed\\x64-windows\\include" /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_6edf0.dir\\Debug\\\\" /Fd"cmTC_6edf0.dir\\Debug\\vc142.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-3.27\\Modules\\CMakeCCompilerABI.c"
+          cl /c /I"C:\\library\\vcpkg\\installed\\x64-windows\\include" /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_a8bc1.dir\\Debug\\\\" /Fd"cmTC_a8bc1.dir\\Debug\\vc142.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-3.27\\Modules\\CMakeCCompilerABI.c"
         Link:
-          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\Community\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lm9q43\\Debug\\cmTC_6edf0.exe" /INCREMENTAL /ILK:"cmTC_6edf0.dir\\Debug\\cmTC_6edf0.ilk" /NOLOGO /LIBPATH:"C:\\library\\vcpkg\\installed\\x64-windows\\lib" /LIBPATH:"C:\\library\\vcpkg\\installed\\x64-windows\\lib\\manual-link" kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib "C:\\library\\vcpkg\\installed\\x64-windows\\lib\\*.lib" /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/projects/tracking/build/CMakeFiles/CMakeScratch/TryCompile-lm9q43/Debug/cmTC_6edf0.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/projects/tracking/build/CMakeFiles/CMakeScratch/TryCompile-lm9q43/Debug/cmTC_6edf0.lib" /MACHINE:X64  /machine:x64 cmTC_6edf0.dir\\Debug\\CMakeCCompilerABI.obj
-          cmTC_6edf0.vcxproj -> C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lm9q43\\Debug\\cmTC_6edf0.exe
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\Community\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-m8bygo\\Debug\\cmTC_a8bc1.exe" /INCREMENTAL /ILK:"cmTC_a8bc1.dir\\Debug\\cmTC_a8bc1.ilk" /NOLOGO /LIBPATH:"C:\\library\\vcpkg\\installed\\x64-windows\\lib" /LIBPATH:"C:\\library\\vcpkg\\installed\\x64-windows\\lib\\manual-link" kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib "C:\\library\\vcpkg\\installed\\x64-windows\\lib\\*.lib" /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/projects/tracking/build/CMakeFiles/CMakeScratch/TryCompile-m8bygo/Debug/cmTC_a8bc1.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/projects/tracking/build/CMakeFiles/CMakeScratch/TryCompile-m8bygo/Debug/cmTC_a8bc1.lib" /MACHINE:X64  /machine:x64 cmTC_a8bc1.dir\\Debug\\CMakeCCompilerABI.obj
+          cmTC_a8bc1.vcxproj -> C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-m8bygo\\Debug\\cmTC_a8bc1.exe
         AppLocalFromInstalled:
-          pwsh.exe -ExecutionPolicy Bypass -noprofile -File "C:\\library\\vcpkg\\scripts\\buildsystems\\msbuild\\applocal.ps1" "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lm9q43\\Debug\\cmTC_6edf0.exe" "C:\\library\\vcpkg\\installed\\x64-windows\\bin" "cmTC_6edf0.dir\\Debug\\cmTC_6edf0.tlog\\cmTC_6edf0.write.1u.tlog" "cmTC_6edf0.dir\\Debug\\vcpkg.applocal.log"
+          pwsh.exe -ExecutionPolicy Bypass -noprofile -File "C:\\library\\vcpkg\\scripts\\buildsystems\\msbuild\\applocal.ps1" "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-m8bygo\\Debug\\cmTC_a8bc1.exe" "C:\\library\\vcpkg\\installed\\x64-windows\\bin" "cmTC_a8bc1.dir\\Debug\\cmTC_a8bc1.tlog\\cmTC_a8bc1.write.1u.tlog" "cmTC_a8bc1.dir\\Debug\\vcpkg.applocal.log"
           'pwsh.exe'은(는) 내부 또는 외부 명령, 실행할 수 있는 프로그램, 또는
           배치 파일이 아닙니다.
-          "pwsh.exe -ExecutionPolicy Bypass -noprofile -File "C:\\library\\vcpkg\\scripts\\buildsystems\\msbuild\\applocal.ps1" "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lm9q43\\Debug\\cmTC_6edf0.exe" "C:\\library\\vcpkg\\installed\\x64-windows\\bin" "cmTC_6edf0.dir\\Debug\\cmTC_6edf0.tlog\\cmTC_6edf0.write.1u.tlog" "cmTC_6edf0.dir\\Debug\\vcpkg.applocal.log"" 명령이 종료되었습니다(코드: 9009).
-          "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -ExecutionPolicy Bypass -noprofile -File "C:\\library\\vcpkg\\scripts\\buildsystems\\msbuild\\applocal.ps1" "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lm9q43\\Debug\\cmTC_6edf0.exe" "C:\\library\\vcpkg\\installed\\x64-windows\\bin" "cmTC_6edf0.dir\\Debug\\cmTC_6edf0.tlog\\cmTC_6edf0.write.1u.tlog" "cmTC_6edf0.dir\\Debug\\vcpkg.applocal.log"
+          "pwsh.exe -ExecutionPolicy Bypass -noprofile -File "C:\\library\\vcpkg\\scripts\\buildsystems\\msbuild\\applocal.ps1" "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-m8bygo\\Debug\\cmTC_a8bc1.exe" "C:\\library\\vcpkg\\installed\\x64-windows\\bin" "cmTC_a8bc1.dir\\Debug\\cmTC_a8bc1.tlog\\cmTC_a8bc1.write.1u.tlog" "cmTC_a8bc1.dir\\Debug\\vcpkg.applocal.log"" 명령이 종료되었습니다(코드: 9009).
+          "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -ExecutionPolicy Bypass -noprofile -File "C:\\library\\vcpkg\\scripts\\buildsystems\\msbuild\\applocal.ps1" "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-m8bygo\\Debug\\cmTC_a8bc1.exe" "C:\\library\\vcpkg\\installed\\x64-windows\\bin" "cmTC_a8bc1.dir\\Debug\\cmTC_a8bc1.tlog\\cmTC_a8bc1.write.1u.tlog" "cmTC_a8bc1.dir\\Debug\\vcpkg.applocal.log"
         FinalizeBuildStatus:
-          "cmTC_6edf0.dir\\Debug\\cmTC_6edf0.tlog\\unsuccessfulbuild" 파일을 삭제하고 있습니다.
-          "cmTC_6edf0.dir\\Debug\\cmTC_6edf0.tlog\\cmTC_6edf0.lastbuildstate"에 연결(touching)하고 있습니다.
-        "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lm9q43\\cmTC_6edf0.vcxproj" 프로젝트를 빌드했습니다(기본 대상).
+          "cmTC_a8bc1.dir\\Debug\\cmTC_a8bc1.tlog\\unsuccessfulbuild" 파일을 삭제하고 있습니다.
+          "cmTC_a8bc1.dir\\Debug\\cmTC_a8bc1.tlog\\cmTC_a8bc1.lastbuildstate"에 연결(touching)하고 있습니다.
+        "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-m8bygo\\cmTC_a8bc1.vcxproj" 프로젝트를 빌드했습니다(기본 대상).
         
         빌드했습니다.
             경고 0개
             오류 0개
         
-        경과 시간: 00:00:01.96
+        경과 시간: 00:00:02.09
         
       exitCode: 0
   -
@@ -206,8 +206,8 @@ events:
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
-      source: "C:/projects/tracking/build/CMakeFiles/CMakeScratch/TryCompile-n39vb3"
-      binary: "C:/projects/tracking/build/CMakeFiles/CMakeScratch/TryCompile-n39vb3"
+      source: "C:/projects/tracking/build/CMakeFiles/CMakeScratch/TryCompile-lro81i"
+      binary: "C:/projects/tracking/build/CMakeFiles/CMakeScratch/TryCompile-lro81i"
     cmakeVariables:
       CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /W3 /GR /EHsc"
       CMAKE_CXX_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
@@ -216,48 +216,48 @@ events:
       variable: "CMAKE_CXX_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: 'C:/projects/tracking/build/CMakeFiles/CMakeScratch/TryCompile-n39vb3'
+        Change Dir: 'C:/projects/tracking/build/CMakeFiles/CMakeScratch/TryCompile-lro81i'
         
-        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2019/Community/MSBuild/Current/Bin/MSBuild.exe" cmTC_95e66.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=16.0 /v:n
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2019/Community/MSBuild/Current/Bin/MSBuild.exe" cmTC_c8fd7.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=16.0 /v:n
         .NET Framework용 Microsoft (R) Build Engine 버전 16.11.2+f32259642
         Copyright (C) Microsoft Corporation. All rights reserved.
         
-        빌드 시작: 2024-01-02 오전 3:08:47
-        1 노드의 "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-n39vb3\\cmTC_95e66.vcxproj" 프로젝트(기본 대상)입니다.
+        빌드 시작: 2024-01-02 오후 11:43:29
+        1 노드의 "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lro81i\\cmTC_c8fd7.vcxproj" 프로젝트(기본 대상)입니다.
         PrepareForBuild:
-          "cmTC_95e66.dir\\Debug\\" 디렉터리를 만들고 있습니다.
-          "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-n39vb3\\Debug\\" 디렉터리를 만들고 있습니다.
-          "cmTC_95e66.dir\\Debug\\cmTC_95e66.tlog\\" 디렉터리를 만들고 있습니다.
+          "cmTC_c8fd7.dir\\Debug\\" 디렉터리를 만들고 있습니다.
+          "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lro81i\\Debug\\" 디렉터리를 만들고 있습니다.
+          "cmTC_c8fd7.dir\\Debug\\cmTC_c8fd7.tlog\\" 디렉터리를 만들고 있습니다.
         InitializeBuildStatus:
-          "AlwaysCreate"이(가) 지정되었기 때문에 "cmTC_95e66.dir\\Debug\\cmTC_95e66.tlog\\unsuccessfulbuild"을(를) 만들고 있습니다.
+          "AlwaysCreate"이(가) 지정되었기 때문에 "cmTC_c8fd7.dir\\Debug\\cmTC_c8fd7.tlog\\unsuccessfulbuild"을(를) 만들고 있습니다.
         VcpkgTripletSelection:
           Using triplet "x64-windows" from "C:\\library\\vcpkg\\installed\\x64-windows\\"
           Using normalized configuration "Release"
         ClCompile:
-          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\Community\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\CL.exe /c /I"C:\\library\\vcpkg\\installed\\x64-windows\\include" /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /GR /Fo"cmTC_95e66.dir\\Debug\\\\" /Fd"cmTC_95e66.dir\\Debug\\vc142.pdb" /external:W3 /Gd /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-3.27\\Modules\\CMakeCXXCompilerABI.cpp"
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\Community\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\CL.exe /c /I"C:\\library\\vcpkg\\installed\\x64-windows\\include" /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /GR /Fo"cmTC_c8fd7.dir\\Debug\\\\" /Fd"cmTC_c8fd7.dir\\Debug\\vc142.pdb" /external:W3 /Gd /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-3.27\\Modules\\CMakeCXXCompilerABI.cpp"
           Microsoft (R) C/C++ 최적화 컴파일러 버전 19.29.30153(x64)
           Copyright (c) Microsoft Corporation. All rights reserved.
           CMakeCXXCompilerABI.cpp
-          cl /c /I"C:\\library\\vcpkg\\installed\\x64-windows\\include" /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /GR /Fo"cmTC_95e66.dir\\Debug\\\\" /Fd"cmTC_95e66.dir\\Debug\\vc142.pdb" /external:W3 /Gd /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-3.27\\Modules\\CMakeCXXCompilerABI.cpp"
+          cl /c /I"C:\\library\\vcpkg\\installed\\x64-windows\\include" /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /GR /Fo"cmTC_c8fd7.dir\\Debug\\\\" /Fd"cmTC_c8fd7.dir\\Debug\\vc142.pdb" /external:W3 /Gd /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-3.27\\Modules\\CMakeCXXCompilerABI.cpp"
         Link:
-          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\Community\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-n39vb3\\Debug\\cmTC_95e66.exe" /INCREMENTAL /ILK:"cmTC_95e66.dir\\Debug\\cmTC_95e66.ilk" /NOLOGO /LIBPATH:"C:\\library\\vcpkg\\installed\\x64-windows\\lib" /LIBPATH:"C:\\library\\vcpkg\\installed\\x64-windows\\lib\\manual-link" kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib "C:\\library\\vcpkg\\installed\\x64-windows\\lib\\*.lib" /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/projects/tracking/build/CMakeFiles/CMakeScratch/TryCompile-n39vb3/Debug/cmTC_95e66.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/projects/tracking/build/CMakeFiles/CMakeScratch/TryCompile-n39vb3/Debug/cmTC_95e66.lib" /MACHINE:X64  /machine:x64 cmTC_95e66.dir\\Debug\\CMakeCXXCompilerABI.obj
-          cmTC_95e66.vcxproj -> C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-n39vb3\\Debug\\cmTC_95e66.exe
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\Community\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lro81i\\Debug\\cmTC_c8fd7.exe" /INCREMENTAL /ILK:"cmTC_c8fd7.dir\\Debug\\cmTC_c8fd7.ilk" /NOLOGO /LIBPATH:"C:\\library\\vcpkg\\installed\\x64-windows\\lib" /LIBPATH:"C:\\library\\vcpkg\\installed\\x64-windows\\lib\\manual-link" kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib "C:\\library\\vcpkg\\installed\\x64-windows\\lib\\*.lib" /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/projects/tracking/build/CMakeFiles/CMakeScratch/TryCompile-lro81i/Debug/cmTC_c8fd7.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/projects/tracking/build/CMakeFiles/CMakeScratch/TryCompile-lro81i/Debug/cmTC_c8fd7.lib" /MACHINE:X64  /machine:x64 cmTC_c8fd7.dir\\Debug\\CMakeCXXCompilerABI.obj
+          cmTC_c8fd7.vcxproj -> C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lro81i\\Debug\\cmTC_c8fd7.exe
         AppLocalFromInstalled:
-          pwsh.exe -ExecutionPolicy Bypass -noprofile -File "C:\\library\\vcpkg\\scripts\\buildsystems\\msbuild\\applocal.ps1" "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-n39vb3\\Debug\\cmTC_95e66.exe" "C:\\library\\vcpkg\\installed\\x64-windows\\bin" "cmTC_95e66.dir\\Debug\\cmTC_95e66.tlog\\cmTC_95e66.write.1u.tlog" "cmTC_95e66.dir\\Debug\\vcpkg.applocal.log"
+          pwsh.exe -ExecutionPolicy Bypass -noprofile -File "C:\\library\\vcpkg\\scripts\\buildsystems\\msbuild\\applocal.ps1" "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lro81i\\Debug\\cmTC_c8fd7.exe" "C:\\library\\vcpkg\\installed\\x64-windows\\bin" "cmTC_c8fd7.dir\\Debug\\cmTC_c8fd7.tlog\\cmTC_c8fd7.write.1u.tlog" "cmTC_c8fd7.dir\\Debug\\vcpkg.applocal.log"
           'pwsh.exe'은(는) 내부 또는 외부 명령, 실행할 수 있는 프로그램, 또는
           배치 파일이 아닙니다.
-          "pwsh.exe -ExecutionPolicy Bypass -noprofile -File "C:\\library\\vcpkg\\scripts\\buildsystems\\msbuild\\applocal.ps1" "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-n39vb3\\Debug\\cmTC_95e66.exe" "C:\\library\\vcpkg\\installed\\x64-windows\\bin" "cmTC_95e66.dir\\Debug\\cmTC_95e66.tlog\\cmTC_95e66.write.1u.tlog" "cmTC_95e66.dir\\Debug\\vcpkg.applocal.log"" 명령이 종료되었습니다(코드: 9009).
-          "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -ExecutionPolicy Bypass -noprofile -File "C:\\library\\vcpkg\\scripts\\buildsystems\\msbuild\\applocal.ps1" "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-n39vb3\\Debug\\cmTC_95e66.exe" "C:\\library\\vcpkg\\installed\\x64-windows\\bin" "cmTC_95e66.dir\\Debug\\cmTC_95e66.tlog\\cmTC_95e66.write.1u.tlog" "cmTC_95e66.dir\\Debug\\vcpkg.applocal.log"
+          "pwsh.exe -ExecutionPolicy Bypass -noprofile -File "C:\\library\\vcpkg\\scripts\\buildsystems\\msbuild\\applocal.ps1" "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lro81i\\Debug\\cmTC_c8fd7.exe" "C:\\library\\vcpkg\\installed\\x64-windows\\bin" "cmTC_c8fd7.dir\\Debug\\cmTC_c8fd7.tlog\\cmTC_c8fd7.write.1u.tlog" "cmTC_c8fd7.dir\\Debug\\vcpkg.applocal.log"" 명령이 종료되었습니다(코드: 9009).
+          "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -ExecutionPolicy Bypass -noprofile -File "C:\\library\\vcpkg\\scripts\\buildsystems\\msbuild\\applocal.ps1" "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lro81i\\Debug\\cmTC_c8fd7.exe" "C:\\library\\vcpkg\\installed\\x64-windows\\bin" "cmTC_c8fd7.dir\\Debug\\cmTC_c8fd7.tlog\\cmTC_c8fd7.write.1u.tlog" "cmTC_c8fd7.dir\\Debug\\vcpkg.applocal.log"
         FinalizeBuildStatus:
-          "cmTC_95e66.dir\\Debug\\cmTC_95e66.tlog\\unsuccessfulbuild" 파일을 삭제하고 있습니다.
-          "cmTC_95e66.dir\\Debug\\cmTC_95e66.tlog\\cmTC_95e66.lastbuildstate"에 연결(touching)하고 있습니다.
-        "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-n39vb3\\cmTC_95e66.vcxproj" 프로젝트를 빌드했습니다(기본 대상).
+          "cmTC_c8fd7.dir\\Debug\\cmTC_c8fd7.tlog\\unsuccessfulbuild" 파일을 삭제하고 있습니다.
+          "cmTC_c8fd7.dir\\Debug\\cmTC_c8fd7.tlog\\cmTC_c8fd7.lastbuildstate"에 연결(touching)하고 있습니다.
+        "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lro81i\\cmTC_c8fd7.vcxproj" 프로젝트를 빌드했습니다(기본 대상).
         
         빌드했습니다.
             경고 0개
             오류 0개
         
-        경과 시간: 00:00:01.96
+        경과 시간: 00:00:02.10
         
       exitCode: 0
   -
@@ -268,13 +268,13 @@ events:
       - "C:/Program Files/CMake/share/cmake-3.27/Modules/FindThreads.cmake:97 (CHECK_C_SOURCE_COMPILES)"
       - "C:/Program Files/CMake/share/cmake-3.27/Modules/FindThreads.cmake:163 (_threads_check_libc)"
       - "C:/Program Files/CMake/share/cmake-3.27/Modules/CMakeFindDependencyMacro.cmake:76 (find_package)"
-      - "C:/anaconda3/Library/lib/cmake/absl/abslConfig.cmake:4 (find_dependency)"
-      - "CMakeLists.txt:7 (find_package)"
+      - "C:/Program Files (x86)/absl/lib/cmake/absl/abslConfig.cmake:4 (find_dependency)"
+      - "CMakeLists.txt:40 (find_package)"
     checks:
       - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
     directories:
-      source: "C:/projects/tracking/build/CMakeFiles/CMakeScratch/TryCompile-zyurj7"
-      binary: "C:/projects/tracking/build/CMakeFiles/CMakeScratch/TryCompile-zyurj7"
+      source: "C:/projects/tracking/build/CMakeFiles/CMakeScratch/TryCompile-pl638v"
+      binary: "C:/projects/tracking/build/CMakeFiles/CMakeScratch/TryCompile-pl638v"
     cmakeVariables:
       CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
       CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
@@ -283,42 +283,42 @@ events:
       variable: "CMAKE_HAVE_LIBC_PTHREAD"
       cached: true
       stdout: |
-        Change Dir: 'C:/projects/tracking/build/CMakeFiles/CMakeScratch/TryCompile-zyurj7'
+        Change Dir: 'C:/projects/tracking/build/CMakeFiles/CMakeScratch/TryCompile-pl638v'
         
-        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2019/Community/MSBuild/Current/Bin/MSBuild.exe" cmTC_84ab3.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=16.0 /v:n
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2019/Community/MSBuild/Current/Bin/MSBuild.exe" cmTC_bfa5d.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=16.0 /v:n
         .NET Framework용 Microsoft (R) Build Engine 버전 16.11.2+f32259642
         Copyright (C) Microsoft Corporation. All rights reserved.
         
-        빌드 시작: 2024-01-02 오전 3:08:50
-        1 노드의 "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-zyurj7\\cmTC_84ab3.vcxproj" 프로젝트(기본 대상)입니다.
+        빌드 시작: 2024-01-02 오후 11:43:31
+        1 노드의 "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-pl638v\\cmTC_bfa5d.vcxproj" 프로젝트(기본 대상)입니다.
         PrepareForBuild:
-          "cmTC_84ab3.dir\\Debug\\" 디렉터리를 만들고 있습니다.
-          "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-zyurj7\\Debug\\" 디렉터리를 만들고 있습니다.
-          "cmTC_84ab3.dir\\Debug\\cmTC_84ab3.tlog\\" 디렉터리를 만들고 있습니다.
+          "cmTC_bfa5d.dir\\Debug\\" 디렉터리를 만들고 있습니다.
+          "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-pl638v\\Debug\\" 디렉터리를 만들고 있습니다.
+          "cmTC_bfa5d.dir\\Debug\\cmTC_bfa5d.tlog\\" 디렉터리를 만들고 있습니다.
         InitializeBuildStatus:
-          "AlwaysCreate"이(가) 지정되었기 때문에 "cmTC_84ab3.dir\\Debug\\cmTC_84ab3.tlog\\unsuccessfulbuild"을(를) 만들고 있습니다.
+          "AlwaysCreate"이(가) 지정되었기 때문에 "cmTC_bfa5d.dir\\Debug\\cmTC_bfa5d.tlog\\unsuccessfulbuild"을(를) 만들고 있습니다.
         VcpkgTripletSelection:
           Using triplet "x64-windows" from "C:\\library\\vcpkg\\installed\\x64-windows\\"
           Using normalized configuration "Release"
         ClCompile:
-          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\Community\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\CL.exe /c /I"C:\\library\\vcpkg\\installed\\x64-windows\\include" /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_84ab3.dir\\Debug\\\\" /Fd"cmTC_84ab3.dir\\Debug\\vc142.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-zyurj7\\src.c"
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\Community\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\CL.exe /c /I"C:\\library\\vcpkg\\installed\\x64-windows\\include" /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_bfa5d.dir\\Debug\\\\" /Fd"cmTC_bfa5d.dir\\Debug\\vc142.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-pl638v\\src.c"
           Microsoft (R) C/C++ 최적화 컴파일러 버전 19.29.30153(x64)
           Copyright (c) Microsoft Corporation. All rights reserved.
           src.c
-          cl /c /I"C:\\library\\vcpkg\\installed\\x64-windows\\include" /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_84ab3.dir\\Debug\\\\" /Fd"cmTC_84ab3.dir\\Debug\\vc142.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-zyurj7\\src.c"
-        C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-zyurj7\\src.c(1,10): fatal error C1083: 포함 파일을 열 수 없습니다. 'pthread.h': No such file or directory [C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-zyurj7\\cmTC_84ab3.vcxproj]
-        "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-zyurj7\\cmTC_84ab3.vcxproj" 프로젝트를 빌드했습니다(기본 대상). - 실패
+          cl /c /I"C:\\library\\vcpkg\\installed\\x64-windows\\include" /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_bfa5d.dir\\Debug\\\\" /Fd"cmTC_bfa5d.dir\\Debug\\vc142.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-pl638v\\src.c"
+        C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-pl638v\\src.c(1,10): fatal error C1083: 포함 파일을 열 수 없습니다. 'pthread.h': No such file or directory [C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-pl638v\\cmTC_bfa5d.vcxproj]
+        "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-pl638v\\cmTC_bfa5d.vcxproj" 프로젝트를 빌드했습니다(기본 대상). - 실패
         
         빌드하지 못했습니다.
         
-        "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-zyurj7\\cmTC_84ab3.vcxproj"(기본 대상)(1)->
+        "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-pl638v\\cmTC_bfa5d.vcxproj"(기본 대상)(1)->
         (ClCompile 대상) -> 
-          C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-zyurj7\\src.c(1,10): fatal error C1083: 포함 파일을 열 수 없습니다. 'pthread.h': No such file or directory [C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-zyurj7\\cmTC_84ab3.vcxproj]
+          C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-pl638v\\src.c(1,10): fatal error C1083: 포함 파일을 열 수 없습니다. 'pthread.h': No such file or directory [C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-pl638v\\cmTC_bfa5d.vcxproj]
         
             경고 0개
             오류 1개
         
-        경과 시간: 00:00:00.53
+        경과 시간: 00:00:00.54
         
       exitCode: 1
   -
@@ -328,13 +328,13 @@ events:
       - "C:/Program Files/CMake/share/cmake-3.27/Modules/FindThreads.cmake:112 (CHECK_LIBRARY_EXISTS)"
       - "C:/Program Files/CMake/share/cmake-3.27/Modules/FindThreads.cmake:175 (_threads_check_lib)"
       - "C:/Program Files/CMake/share/cmake-3.27/Modules/CMakeFindDependencyMacro.cmake:76 (find_package)"
-      - "C:/anaconda3/Library/lib/cmake/absl/abslConfig.cmake:4 (find_dependency)"
-      - "CMakeLists.txt:7 (find_package)"
+      - "C:/Program Files (x86)/absl/lib/cmake/absl/abslConfig.cmake:4 (find_dependency)"
+      - "CMakeLists.txt:40 (find_package)"
     checks:
       - "Looking for pthread_create in pthreads"
     directories:
-      source: "C:/projects/tracking/build/CMakeFiles/CMakeScratch/TryCompile-00uulp"
-      binary: "C:/projects/tracking/build/CMakeFiles/CMakeScratch/TryCompile-00uulp"
+      source: "C:/projects/tracking/build/CMakeFiles/CMakeScratch/TryCompile-w8lul6"
+      binary: "C:/projects/tracking/build/CMakeFiles/CMakeScratch/TryCompile-w8lul6"
     cmakeVariables:
       CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
       CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
@@ -343,44 +343,44 @@ events:
       variable: "CMAKE_HAVE_PTHREADS_CREATE"
       cached: true
       stdout: |
-        Change Dir: 'C:/projects/tracking/build/CMakeFiles/CMakeScratch/TryCompile-00uulp'
+        Change Dir: 'C:/projects/tracking/build/CMakeFiles/CMakeScratch/TryCompile-w8lul6'
         
-        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2019/Community/MSBuild/Current/Bin/MSBuild.exe" cmTC_8d526.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=16.0 /v:n
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2019/Community/MSBuild/Current/Bin/MSBuild.exe" cmTC_581ca.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=16.0 /v:n
         .NET Framework용 Microsoft (R) Build Engine 버전 16.11.2+f32259642
         Copyright (C) Microsoft Corporation. All rights reserved.
         
-        빌드 시작: 2024-01-02 오전 3:08:51
-        1 노드의 "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-00uulp\\cmTC_8d526.vcxproj" 프로젝트(기본 대상)입니다.
+        빌드 시작: 2024-01-02 오후 11:43:32
+        1 노드의 "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-w8lul6\\cmTC_581ca.vcxproj" 프로젝트(기본 대상)입니다.
         PrepareForBuild:
-          "cmTC_8d526.dir\\Debug\\" 디렉터리를 만들고 있습니다.
-          "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-00uulp\\Debug\\" 디렉터리를 만들고 있습니다.
-          "cmTC_8d526.dir\\Debug\\cmTC_8d526.tlog\\" 디렉터리를 만들고 있습니다.
+          "cmTC_581ca.dir\\Debug\\" 디렉터리를 만들고 있습니다.
+          "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-w8lul6\\Debug\\" 디렉터리를 만들고 있습니다.
+          "cmTC_581ca.dir\\Debug\\cmTC_581ca.tlog\\" 디렉터리를 만들고 있습니다.
         InitializeBuildStatus:
-          "AlwaysCreate"이(가) 지정되었기 때문에 "cmTC_8d526.dir\\Debug\\cmTC_8d526.tlog\\unsuccessfulbuild"을(를) 만들고 있습니다.
+          "AlwaysCreate"이(가) 지정되었기 때문에 "cmTC_581ca.dir\\Debug\\cmTC_581ca.tlog\\unsuccessfulbuild"을(를) 만들고 있습니다.
         VcpkgTripletSelection:
           Using triplet "x64-windows" from "C:\\library\\vcpkg\\installed\\x64-windows\\"
           Using normalized configuration "Release"
         ClCompile:
-          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\Community\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\CL.exe /c /I"C:\\library\\vcpkg\\installed\\x64-windows\\include" /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_8d526.dir\\Debug\\\\" /Fd"cmTC_8d526.dir\\Debug\\vc142.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-00uulp\\CheckFunctionExists.c"
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\Community\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\CL.exe /c /I"C:\\library\\vcpkg\\installed\\x64-windows\\include" /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_581ca.dir\\Debug\\\\" /Fd"cmTC_581ca.dir\\Debug\\vc142.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-w8lul6\\CheckFunctionExists.c"
           Microsoft (R) C/C++ 최적화 컴파일러 버전 19.29.30153(x64)
           Copyright (c) Microsoft Corporation. All rights reserved.
           CheckFunctionExists.c
-          cl /c /I"C:\\library\\vcpkg\\installed\\x64-windows\\include" /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_8d526.dir\\Debug\\\\" /Fd"cmTC_8d526.dir\\Debug\\vc142.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-00uulp\\CheckFunctionExists.c"
+          cl /c /I"C:\\library\\vcpkg\\installed\\x64-windows\\include" /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_581ca.dir\\Debug\\\\" /Fd"cmTC_581ca.dir\\Debug\\vc142.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-w8lul6\\CheckFunctionExists.c"
         Link:
-          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\Community\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-00uulp\\Debug\\cmTC_8d526.exe" /INCREMENTAL /ILK:"cmTC_8d526.dir\\Debug\\cmTC_8d526.ilk" /NOLOGO /LIBPATH:"C:\\library\\vcpkg\\installed\\x64-windows\\lib" /LIBPATH:"C:\\library\\vcpkg\\installed\\x64-windows\\lib\\manual-link" pthreads.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib "C:\\library\\vcpkg\\installed\\x64-windows\\lib\\*.lib" /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/projects/tracking/build/CMakeFiles/CMakeScratch/TryCompile-00uulp/Debug/cmTC_8d526.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/projects/tracking/build/CMakeFiles/CMakeScratch/TryCompile-00uulp/Debug/cmTC_8d526.lib" /MACHINE:X64  /machine:x64 cmTC_8d526.dir\\Debug\\CheckFunctionExists.obj
-        LINK : fatal error LNK1104: 'pthreads.lib' 파일을 열 수 없습니다. [C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-00uulp\\cmTC_8d526.vcxproj]
-        "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-00uulp\\cmTC_8d526.vcxproj" 프로젝트를 빌드했습니다(기본 대상). - 실패
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\Community\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-w8lul6\\Debug\\cmTC_581ca.exe" /INCREMENTAL /ILK:"cmTC_581ca.dir\\Debug\\cmTC_581ca.ilk" /NOLOGO /LIBPATH:"C:\\library\\vcpkg\\installed\\x64-windows\\lib" /LIBPATH:"C:\\library\\vcpkg\\installed\\x64-windows\\lib\\manual-link" pthreads.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib "C:\\library\\vcpkg\\installed\\x64-windows\\lib\\*.lib" /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/projects/tracking/build/CMakeFiles/CMakeScratch/TryCompile-w8lul6/Debug/cmTC_581ca.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/projects/tracking/build/CMakeFiles/CMakeScratch/TryCompile-w8lul6/Debug/cmTC_581ca.lib" /MACHINE:X64  /machine:x64 cmTC_581ca.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: 'pthreads.lib' 파일을 열 수 없습니다. [C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-w8lul6\\cmTC_581ca.vcxproj]
+        "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-w8lul6\\cmTC_581ca.vcxproj" 프로젝트를 빌드했습니다(기본 대상). - 실패
         
         빌드하지 못했습니다.
         
-        "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-00uulp\\cmTC_8d526.vcxproj"(기본 대상)(1)->
+        "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-w8lul6\\cmTC_581ca.vcxproj"(기본 대상)(1)->
         (Link 대상) -> 
-          LINK : fatal error LNK1104: 'pthreads.lib' 파일을 열 수 없습니다. [C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-00uulp\\cmTC_8d526.vcxproj]
+          LINK : fatal error LNK1104: 'pthreads.lib' 파일을 열 수 없습니다. [C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-w8lul6\\cmTC_581ca.vcxproj]
         
             경고 0개
             오류 1개
         
-        경과 시간: 00:00:00.72
+        경과 시간: 00:00:00.63
         
       exitCode: 1
   -
@@ -390,13 +390,13 @@ events:
       - "C:/Program Files/CMake/share/cmake-3.27/Modules/FindThreads.cmake:112 (CHECK_LIBRARY_EXISTS)"
       - "C:/Program Files/CMake/share/cmake-3.27/Modules/FindThreads.cmake:176 (_threads_check_lib)"
       - "C:/Program Files/CMake/share/cmake-3.27/Modules/CMakeFindDependencyMacro.cmake:76 (find_package)"
-      - "C:/anaconda3/Library/lib/cmake/absl/abslConfig.cmake:4 (find_dependency)"
-      - "CMakeLists.txt:7 (find_package)"
+      - "C:/Program Files (x86)/absl/lib/cmake/absl/abslConfig.cmake:4 (find_dependency)"
+      - "CMakeLists.txt:40 (find_package)"
     checks:
       - "Looking for pthread_create in pthread"
     directories:
-      source: "C:/projects/tracking/build/CMakeFiles/CMakeScratch/TryCompile-k99p2a"
-      binary: "C:/projects/tracking/build/CMakeFiles/CMakeScratch/TryCompile-k99p2a"
+      source: "C:/projects/tracking/build/CMakeFiles/CMakeScratch/TryCompile-s7y6mc"
+      binary: "C:/projects/tracking/build/CMakeFiles/CMakeScratch/TryCompile-s7y6mc"
     cmakeVariables:
       CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
       CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
@@ -405,44 +405,44 @@ events:
       variable: "CMAKE_HAVE_PTHREAD_CREATE"
       cached: true
       stdout: |
-        Change Dir: 'C:/projects/tracking/build/CMakeFiles/CMakeScratch/TryCompile-k99p2a'
+        Change Dir: 'C:/projects/tracking/build/CMakeFiles/CMakeScratch/TryCompile-s7y6mc'
         
-        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2019/Community/MSBuild/Current/Bin/MSBuild.exe" cmTC_5cbde.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=16.0 /v:n
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2019/Community/MSBuild/Current/Bin/MSBuild.exe" cmTC_72f16.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=16.0 /v:n
         .NET Framework용 Microsoft (R) Build Engine 버전 16.11.2+f32259642
         Copyright (C) Microsoft Corporation. All rights reserved.
         
-        빌드 시작: 2024-01-02 오전 3:08:52
-        1 노드의 "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-k99p2a\\cmTC_5cbde.vcxproj" 프로젝트(기본 대상)입니다.
+        빌드 시작: 2024-01-02 오후 11:43:33
+        1 노드의 "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s7y6mc\\cmTC_72f16.vcxproj" 프로젝트(기본 대상)입니다.
         PrepareForBuild:
-          "cmTC_5cbde.dir\\Debug\\" 디렉터리를 만들고 있습니다.
-          "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-k99p2a\\Debug\\" 디렉터리를 만들고 있습니다.
-          "cmTC_5cbde.dir\\Debug\\cmTC_5cbde.tlog\\" 디렉터리를 만들고 있습니다.
+          "cmTC_72f16.dir\\Debug\\" 디렉터리를 만들고 있습니다.
+          "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s7y6mc\\Debug\\" 디렉터리를 만들고 있습니다.
+          "cmTC_72f16.dir\\Debug\\cmTC_72f16.tlog\\" 디렉터리를 만들고 있습니다.
         InitializeBuildStatus:
-          "AlwaysCreate"이(가) 지정되었기 때문에 "cmTC_5cbde.dir\\Debug\\cmTC_5cbde.tlog\\unsuccessfulbuild"을(를) 만들고 있습니다.
+          "AlwaysCreate"이(가) 지정되었기 때문에 "cmTC_72f16.dir\\Debug\\cmTC_72f16.tlog\\unsuccessfulbuild"을(를) 만들고 있습니다.
         VcpkgTripletSelection:
           Using triplet "x64-windows" from "C:\\library\\vcpkg\\installed\\x64-windows\\"
           Using normalized configuration "Release"
         ClCompile:
-          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\Community\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\CL.exe /c /I"C:\\library\\vcpkg\\installed\\x64-windows\\include" /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_5cbde.dir\\Debug\\\\" /Fd"cmTC_5cbde.dir\\Debug\\vc142.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-k99p2a\\CheckFunctionExists.c"
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\Community\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\CL.exe /c /I"C:\\library\\vcpkg\\installed\\x64-windows\\include" /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_72f16.dir\\Debug\\\\" /Fd"cmTC_72f16.dir\\Debug\\vc142.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s7y6mc\\CheckFunctionExists.c"
           Microsoft (R) C/C++ 최적화 컴파일러 버전 19.29.30153(x64)
           Copyright (c) Microsoft Corporation. All rights reserved.
           CheckFunctionExists.c
-          cl /c /I"C:\\library\\vcpkg\\installed\\x64-windows\\include" /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_5cbde.dir\\Debug\\\\" /Fd"cmTC_5cbde.dir\\Debug\\vc142.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-k99p2a\\CheckFunctionExists.c"
+          cl /c /I"C:\\library\\vcpkg\\installed\\x64-windows\\include" /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_72f16.dir\\Debug\\\\" /Fd"cmTC_72f16.dir\\Debug\\vc142.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s7y6mc\\CheckFunctionExists.c"
         Link:
-          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\Community\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-k99p2a\\Debug\\cmTC_5cbde.exe" /INCREMENTAL /ILK:"cmTC_5cbde.dir\\Debug\\cmTC_5cbde.ilk" /NOLOGO /LIBPATH:"C:\\library\\vcpkg\\installed\\x64-windows\\lib" /LIBPATH:"C:\\library\\vcpkg\\installed\\x64-windows\\lib\\manual-link" pthread.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib "C:\\library\\vcpkg\\installed\\x64-windows\\lib\\*.lib" /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/projects/tracking/build/CMakeFiles/CMakeScratch/TryCompile-k99p2a/Debug/cmTC_5cbde.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/projects/tracking/build/CMakeFiles/CMakeScratch/TryCompile-k99p2a/Debug/cmTC_5cbde.lib" /MACHINE:X64  /machine:x64 cmTC_5cbde.dir\\Debug\\CheckFunctionExists.obj
-        LINK : fatal error LNK1104: 'pthread.lib' 파일을 열 수 없습니다. [C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-k99p2a\\cmTC_5cbde.vcxproj]
-        "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-k99p2a\\cmTC_5cbde.vcxproj" 프로젝트를 빌드했습니다(기본 대상). - 실패
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\Community\\VC\\Tools\\MSVC\\14.29.30133\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s7y6mc\\Debug\\cmTC_72f16.exe" /INCREMENTAL /ILK:"cmTC_72f16.dir\\Debug\\cmTC_72f16.ilk" /NOLOGO /LIBPATH:"C:\\library\\vcpkg\\installed\\x64-windows\\lib" /LIBPATH:"C:\\library\\vcpkg\\installed\\x64-windows\\lib\\manual-link" pthread.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib "C:\\library\\vcpkg\\installed\\x64-windows\\lib\\*.lib" /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/projects/tracking/build/CMakeFiles/CMakeScratch/TryCompile-s7y6mc/Debug/cmTC_72f16.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/projects/tracking/build/CMakeFiles/CMakeScratch/TryCompile-s7y6mc/Debug/cmTC_72f16.lib" /MACHINE:X64  /machine:x64 cmTC_72f16.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: 'pthread.lib' 파일을 열 수 없습니다. [C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s7y6mc\\cmTC_72f16.vcxproj]
+        "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s7y6mc\\cmTC_72f16.vcxproj" 프로젝트를 빌드했습니다(기본 대상). - 실패
         
         빌드하지 못했습니다.
         
-        "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-k99p2a\\cmTC_5cbde.vcxproj"(기본 대상)(1)->
+        "C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s7y6mc\\cmTC_72f16.vcxproj"(기본 대상)(1)->
         (Link 대상) -> 
-          LINK : fatal error LNK1104: 'pthread.lib' 파일을 열 수 없습니다. [C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-k99p2a\\cmTC_5cbde.vcxproj]
+          LINK : fatal error LNK1104: 'pthread.lib' 파일을 열 수 없습니다. [C:\\projects\\tracking\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s7y6mc\\cmTC_72f16.vcxproj]
         
             경고 0개
             오류 1개
         
-        경과 시간: 00:00:00.60
+        경과 시간: 00:00:00.62
         
       exitCode: 1
 ...

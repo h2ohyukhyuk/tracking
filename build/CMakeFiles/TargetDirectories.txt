@@ -1,0 +1,4 @@
+C:/projects/tracking/build/CMakeFiles/Proto_OBJECTS.dir
+C:/projects/tracking/build/CMakeFiles/Tracker.dir
+C:/projects/tracking/build/CMakeFiles/ALL_BUILD.dir
+C:/projects/tracking/build/CMakeFiles/ZERO_CHECK.dir
