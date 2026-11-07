@@ -1,0 +1,18 @@
+{
+  "commit": "4cf89a70942ca3252e46ace7e4552f53be9bef2e",
+  "sha256": {
+    "LICENSE": "8707eef0533987efc5b155d64761eeb6e20793f50b9bd1a68dad1cf4719d0ed8",
+    "mediapipe/framework/port/opencv_calib3d_inc.h": "4456a580f20d241163c206bd8848393a002c238a96b8cd1cb6dfd81d0d74c22a",
+    "mediapipe/framework/port/opencv_imgproc_inc.h": "e45caa8c541088e014cbd03c2c5b1d65c9abaedf330bbf3c4ca1c7d3647a96d7",
+    "mediapipe/framework/port/opencv_core_inc.h": "643d8125b6e79e0919568049f0ff5952e289faf367f75fcdd04b64265fa1b2f8",
+    "mediapipe/util/tracking/measure_time.cc": "8a0f30d707734a64fff581bf78bc8a312d9e179de0bf767cd0e0798878b37183",
+    "mediapipe/util/tracking/measure_time.h": "3b351f2897e58b0adbb33741bd112df99f22e73160497ab0520f8435ece76cfc",
+    "mediapipe/util/tracking/motion_models.cc": "e45a1f0f6aa5acc9a7512f305b9089d17d6d34f7a9175d0c10cf7c1087cd2080",
+    "mediapipe/util/tracking/motion_models.h": "b0c1de7c2ceabd39d2084c90bc101cdbf6f6ccf1911f064149c729a05b6b6228",
+    "mediapipe/framework/port/vector.h": "cb30a4c715c36e72711385e4afbc99436be17326165d24cab60ce1722ded7f42",
+    "mediapipe/framework/deps/vector.h": "953e781936d53808abd624b5fd4e9f27e1603a9fb74708918bba53fa9718615e",
+    "mediapipe/framework/port/singleton.h": "4c6d1fe5caf3017b95de5345f6f6eb09c8c3a9f0b7bf5fd91448ec813ecd2572",
+    "mediapipe/framework/deps/singleton.h": "c721d4bc18a2db43d23b0a4b8e5b789b24e60a9109c5dc64a2d007f6f3cdb7b4",
+    "mediapipe/framework/port/logging.h": "a4bf2f09d1b7e39e9c89139a8cff426221fc9ca2fe3e8af35512d4ee3b588e8e"
+  }
+}

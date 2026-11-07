@@ -1,0 +1,28 @@
+{
+  "version": 6,
+  "configurePresets": [
+    {
+      "name": "shared",
+      "displayName": "Windows x64 DLL",
+      "generator": "Visual Studio 18 2026",
+      "architecture": "x64",
+      "binaryDir": "${sourceDir}/out/shared",
+      "cacheVariables": {"BUILD_SHARED_LIBS": "ON"}
+    },
+    {
+      "name": "static",
+      "inherits": "shared",
+      "displayName": "Windows x64 static library",
+      "binaryDir": "${sourceDir}/out/static",
+      "cacheVariables": {"BUILD_SHARED_LIBS": "OFF"}
+    }
+  ],
+  "buildPresets": [
+    {"name": "shared", "configurePreset": "shared", "configuration": "Release", "jobs": 4},
+    {"name": "static", "configurePreset": "static", "configuration": "Release", "jobs": 4}
+  ],
+  "testPresets": [
+    {"name": "shared", "configurePreset": "shared", "configuration": "Release", "output": {"outputOnFailure": true}},
+    {"name": "static", "configurePreset": "static", "configuration": "Release", "output": {"outputOnFailure": true}}
+  ]
+}

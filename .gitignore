@@ -1,0 +1,11 @@
+/out/
+/build/
+/out-*.log
+/*.pb.cc
+/*.pb.h
+/CMakeUserPresets.json
+/third_party/abseil-cpp/
+/third_party/protobuf/
+/third_party/eigen/
+__pycache__/
+/sample-tracking.avi
